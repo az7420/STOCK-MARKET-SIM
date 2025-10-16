@@ -1,0 +1,43 @@
+# -------------------------
+# Server Configuration
+# -------------------------
+server.port=8080
+server.servlet.context-path=/api
+
+# -------------------------
+# JWT Configuration
+# -------------------------
+# Change this to a secure 256-bit secret for production
+jwt.secret=your-super-secret-key-change-this-in-production-minimum-256-bits
+jwt.expiration=86400000   # 24 hours in milliseconds
+
+# -------------------------
+# CORS allowed origins
+# -------------------------
+cors.allowed-origins=http://localhost:3000,http://localhost:4200
+
+# -------------------------
+# Logging
+# -------------------------
+logging.level.com.stockmarket=DEBUG
+logging.level.org.springframework.web=INFO
+logging.level.org.springframework.data.mongodb=DEBUG
+
+# -------------------------
+# Stock Update Configuration
+# -------------------------
+stock.update.interval=3000  # milliseconds
+
+# -------------------------
+# Application Properties
+# -------------------------
+app.initial.balance=100000
+
+# -------------------------
+# MongoDB Atlas Configuration
+# -------------------------
+spring.data.mongodb.uri=mongodb+srv://ak673181:Passcodes4720@cluster0.iju2gv0.mongodb.net/stock-simulator-db?retryWrites=true&w=majority&appName=Cluster0
+spring.data.mongodb.database=stock-simulator-db
+spring.data.mongodb.auto-index-creation=true   
+# optional but recommended
+spring.data.mongodb.uri=mongodb+srv://ak673181:Passcodes4720@cluster0.iju2gv0.mongodb.net/stock-simulator-db?retryWrites=true&w=majority&tls=true&tlsInsecure=false
